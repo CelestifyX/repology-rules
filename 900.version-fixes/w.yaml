@@ -86,6 +86,8 @@
 - { name: wine,                        ver: "9.0_3",                 ruleset: homebrew_casks, incorrect: true }
 - { name: wine,                                                      ruleset: homebrew_casks, untrusted: true } # accused of fake 9.0_3
 - { name: wine,                        wwwpat: macOS_Wine_builds,                          untrusted: true }
+- { name: wine,                        ver: "12.0_rc3",              ruleset: starkos,     incorrect: true }
+- { name: wine,                                                      ruleset: starkos,     untrusted: true } # accused of fake 12.0_rc2
 - { name: winetricks,                  ver: "20250212",              ruleset: freebsd,     incorrect: true }
 - { name: winetricks,                                                ruleset: freebsd,     untrusted: true } # accused of fake 20250212
 - { name: winetricks,                  ver: "20250207",              ruleset: sisyphus,    incorrect: true }
